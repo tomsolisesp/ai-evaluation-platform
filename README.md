@@ -1,5 +1,7 @@
 # AI evaluation platform
 
+[![Tests](https://github.com/tomsolisesp/ai-evaluation-platform/actions/workflows/tests.yml/badge.svg?branch=codex%2Fportfolio-improvements-2026-12-07)](https://github.com/tomsolisesp/ai-evaluation-platform/actions/workflows/tests.yml)
+
 A local evaluation workbench for comparing configured language models on the same cases. It records responses, exact-match and expected-text checks, latency, provider-reported tokens, optional cost estimates and errors. SQLite retains runs for the dashboard and JSON API.
 
 ## Run
