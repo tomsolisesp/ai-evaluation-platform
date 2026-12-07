@@ -1,0 +1,54 @@
+{
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "scope": "One real local model, three smoke cases; no multi-model quality claim",
+  "rows": [
+    {
+      "model": "qwen.gguf",
+      "case_id": "arithmetic",
+      "prompt": "What is 2 + 2? Reply with only the number.",
+      "expected": "4",
+      "started_at": "2026-12-07T14:17:55.323869+00:00",
+      "status": "ok",
+      "answer": "4",
+      "input_tokens": 43,
+      "output_tokens": 2,
+      "estimated_cost_usd": null,
+      "pricing": null,
+      "exact_match": true,
+      "contains_expected": true,
+      "latency_ms": 1561.244083000929
+    },
+    {
+      "model": "qwen.gguf",
+      "case_id": "translation",
+      "prompt": "Translate gato into English. Reply with one word.",
+      "expected": "cat",
+      "started_at": "2026-12-07T14:17:56.885114+00:00",
+      "status": "ok",
+      "answer": "cat",
+      "input_tokens": 40,
+      "output_tokens": 2,
+      "estimated_cost_usd": null,
+      "pricing": null,
+      "exact_match": true,
+      "contains_expected": true,
+      "latency_ms": 1290.3952499909792
+    },
+    {
+      "model": "qwen.gguf",
+      "case_id": "extraction",
+      "prompt": "The order has 3 blue mugs. What color are the mugs? Reply with one word.",
+      "expected": "blue",
+      "started_at": "2026-12-07T14:17:58.175512+00:00",
+      "status": "ok",
+      "answer": "blue",
+      "input_tokens": 50,
+      "output_tokens": 2,
+      "estimated_cost_usd": null,
+      "pricing": null,
+      "exact_match": true,
+      "contains_expected": true,
+      "latency_ms": 1216.0094580031
+    }
+  ]
+}
