@@ -38,3 +38,9 @@ Docker: `docker build -t ai-evaluation .`, then `docker run --rm -p 127.0.0.1:80
 ## Recorded demonstration
 
 `reports/local-qwen.json` records three real calls to a local Qwen model, with provider token usage and measured latency. All three exact-match checks passed; costs remain unknown (`null`). This is a small single-model smoke demonstration, not a representative benchmark. Multi-model attribution, differing answers and provider failures are covered by controlled tests.
+
+## Browser demonstration
+
+![Live local evaluation captured in Chrome](docs/demo.png)
+
+The browser submitted an arithmetic case to the configured local Qwen endpoint, displayed its exact-match result, provider tokens and measured latency, and saved the run to SQLite. Unknown costs remained unknown.

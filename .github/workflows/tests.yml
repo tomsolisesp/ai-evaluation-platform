@@ -13,3 +13,8 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - run: python -m pytest -q
       - run: docker build -t evaluation-test .
+      - name: Container startup smoke test
+        run: |
+          docker run -d --name app-smoke -p 127.0.0.1:18888:8000 evaluation-test
+          trap 'docker logs app-smoke; docker rm -f app-smoke' EXIT
+          curl --fail --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:18888/models
